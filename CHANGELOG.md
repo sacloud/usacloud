@@ -1,5 +1,13 @@
 # Changelog
 
+## [v1.22.13](https://github.com/sacloud/usacloud/compare/v1.22.12...v1.22.13) - 2026-12-10
+
+### 📦 Dependency Updates
+- go: bump golang.org/x/crypto from 0.58.0 to 0.60.0 by @dependabot[bot] in https://github.com/sacloud/usacloud/pull/1374
+- ci: bump actions/setup-go from 7.0.0 to 7.1.0 by @dependabot[bot] in https://github.com/sacloud/usacloud/pull/1369
+- ci: bump actions/create-github-app-token from 3.3.0 to 3.4.0 by @dependabot[bot] in https://github.com/sacloud/usacloud/pull/1370
+- go: bump github.com/huandu/xstrings from 1.6.3 to 1.6.7 by @dependabot[bot] in https://github.com/sacloud/usacloud/pull/1373
+
 ## [v1.22.12](https://github.com/sacloud/usacloud/compare/v1.22.11...v1.22.12) - 2026-11-12
 
 ### 🚀 Changes
