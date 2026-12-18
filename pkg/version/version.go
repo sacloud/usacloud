@@ -21,7 +21,7 @@ import (
 
 var (
 	// Version app version
-	Version = "1.22.13"
+	Version = "1.22.14"
 	// Revision git commit short commithash
 	Revision = "xxxxxx" // set on build time
 
