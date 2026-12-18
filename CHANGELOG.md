@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.22.14](https://github.com/sacloud/usacloud/compare/v1.22.13...v1.22.14) - 2026-12-18
+
+### 🚀 Changes
+- Potential fix for code scanning alert no. 15: Workflow does not contain permissions by @tokuhirom in https://github.com/sacloud/usacloud/pull/1381
+- Potential fix for code scanning alert no. 3: Workflow does not contain permissions by @tokuhirom in https://github.com/sacloud/usacloud/pull/1383
+
 ## [v1.22.13](https://github.com/sacloud/usacloud/compare/v1.22.12...v1.22.13) - 2026-12-10
 
 ### 📦 Dependency Updates
